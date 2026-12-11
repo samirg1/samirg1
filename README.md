@@ -15,6 +15,7 @@
 
 > Builder of products, apps, and tools — mostly TypeScript & React / React Native 🚀
 
+- Portfolio: [samir.build](https://samir.build)
 ---
 
 ## Projects
