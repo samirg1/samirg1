@@ -20,7 +20,7 @@
 
 ## Projects
 
-- **[Kitmap](https://kitmap.web.app)** - iOS paint-by-numbers helper: snap one photo of your canvas, every number is read on-device, and maps are shared by painting code
+- **[Kitmap](https://kitmap.web.app)** - iOS paint-by-numbers helper: snap one photo of your canvas & every number is read on-device
 ![React Native](https://img.shields.io/badge/--20232A?logo=react)
 ![Expo](https://img.shields.io/badge/--000020?logo=expo)
 ![TypeScript](https://img.shields.io/badge/--3178C6?logo=typescript&logoColor=white)
