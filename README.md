@@ -20,6 +20,13 @@
 
 ## Projects
 
+- **[Kitmap](https://kitmap.web.app)** - iOS paint-by-numbers helper: snap one photo of your canvas, every number is read on-device, and maps are shared by painting code
+![React Native](https://img.shields.io/badge/--20232A?logo=react)
+![Expo](https://img.shields.io/badge/--000020?logo=expo)
+![TypeScript](https://img.shields.io/badge/--3178C6?logo=typescript&logoColor=white)
+![Swift](https://img.shields.io/badge/--F05138?logo=swift&logoColor=white)
+![Firebase](https://img.shields.io/badge/--DD2C00?logo=firebase&logoColor=white)
+
 - **[Reveal Studio](https://revealstudio.app)** - Customise & publish your own website to reveal a gift, surprise, news, and more!
 ![TypeScript](https://img.shields.io/badge/--3178C6?logo=typescript&logoColor=white)
 ![Convex](https://img.shields.io/badge/--EE342F?logo=convex&logoColor=white)
